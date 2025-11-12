@@ -1,0 +1,241 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: "Poppins", sans-serif;
+
+  /* Quitar flechas de input number */
+  input[type="number"]::-webkit-inner-spin-button,
+  input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+
+  input[type="number"] {
+    -moz-appearance: textfield;
+  }
+}
+
+::-webkit-scrollbar {
+  /* display: none; */
+}
+
+input:focus,
+textarea:focus,
+select:focus,
+button:focus {
+  outline: none;
+}
+
+.flex-colo {
+  @apply flex flex-col justify-center items-center;
+}
+
+.flex-rows {
+  @apply flex flex-row justify-center items-center;
+}
+
+.flex-btn {
+  @apply flex justify-between items-center;
+}
+
+.transitions {
+  @apply transition duration-500 ease-in-out;
+}
+
+.box-shadow {
+  box-shadow: 0px 0px 13px 0px rgba(24, 50, 83, 0.23);
+}
+
+.box-hover {
+  box-shadow: 0px 0px 21px -6px rgba(19, 19, 48, 0.24);
+}
+
+/* calender */
+.rbc-date-cell {
+  font-size: 12px !important;
+  color: #183253;
+}
+
+.rbc-time-slot .rbc-label {
+  font-size: 12px !important;
+  color: #183253;
+  text-transform: capitalize !important;
+}
+
+/* siku */
+.rbc-time-header-content .rbc-header,
+.rbc-month-header .rbc-header {
+  font-size: 12px !important;
+  color: #183253;
+  height: 30px;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  font-weight: 600 !important;
+  background-color: #f8f9fa;
+  text-transform: capitalize !important;
+}
+
+.rbc-time-view {
+  background-color: #fff !important;
+}
+
+.rbc-show-more {
+  font-weight: 600 !important;
+  font-size: 12px !important;
+  color: #FFC90E !important;
+}
+
+.rbc-toolbar .rbc-toolbar-label {
+  font-size: 20px !important;
+  color: #183253;
+  font-weight: 500 !important;
+  text-transform: capitalize !important;
+}
+
+.button-fb {
+  box-shadow: 0px 24px 48px 0px rgb(220, 150, 138);
+}
+
+/* picker */
+.react-datepicker {
+  font-family: "Poppins", sans-serif;
+  font-size: 12px !important;
+  color: #183253;
+  text-transform: capitalize !important;
+  border: 1px solid #e8ebee !important;
+}
+
+.react-datepicker__day,
+.react-datepicker__day-name {
+  border-radius: 100% !important;
+  margin: 5px !important;
+  padding: 5px 0 !important;
+  width: 37px !important;
+  color: #7e7e7e !important;
+  background-color: #fff !important;
+}
+
+.react-datepicker__day--selected {
+  background-color: #FFC90E !important;
+  color: #fff !important;
+}
+
+.react-datepicker__day-name {
+  color: #183253 !important;
+}
+
+.react-datepicker__time-container .react-datepicker__time .react-datepicker__time-box ul.react-datepicker__time-list li.react-datepicker__time-list-item {
+  height: 40px !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  background-color: #fff !important;
+}
+
+.react-datepicker__time-container .react-datepicker__time .react-datepicker__time-box ul.react-datepicker__time-list li.react-datepicker__time-list-item--selected {
+  background-color: #FFC90E !important;
+  color: #fff !important;
+  z-index: 30;
+}
+
+.react-datepicker__header--time {
+  background-color: #f3f5f7 !important;
+}
+
+.react-datepicker-time__header {
+  font-size: 14px !important;
+  color: #183253 !important;
+  font-weight: 600 !important;
+}
+
+.react-datepicker__day--in-range {
+  background-color: #FFC90E !important;
+  color: #fff !important;
+}
+
+/** react-tabs */
+.react-tabs {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.react-tabs__tab-list {
+  border-bottom: 1px solid #e8ebee;
+  border-radius: 0.5rem;
+  padding: 0;
+}
+
+.react-tabs__tab {
+  display: inline-block;
+  border: 1px solid #e8ebee;
+  border-radius: 0.5rem 0.5rem 0 0;
+  border-bottom: none;
+  bottom: -1px;
+  position: relative;
+  list-style: none;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+.react-tabs__tab--selected {
+  background: #fff;
+  border-color: #e8ebee;
+  color: black;
+  border-radius: 0.5rem 0.5rem 0 0;
+}
+
+.react-tabs__tab--disabled {
+  color: #e8ebee;
+  cursor: default;
+}
+
+.react-tabs__tab:focus {
+  color: #FFC90E;
+  font-weight: 600;
+}
+
+.react-tabs__tab:focus:after {
+  content: "";
+  position: absolute;
+  height: 5px;
+  left: -4px;
+  right: -4px;
+
+  background: #fff;
+}
+
+.react-tabs__tab-panel {
+  display: none;
+  border: 1px solid #e8ebee;
+  border-radius: 0 0 0.5rem 0.5rem;
+  border-top: none;
+}
+
+.react-tabs__tab-panel--selected {
+  display: block;
+}
+
+/** Scroll Controllers */
+::-webkit-scrollbar {
+  width: .4rem;
+  padding: 0;
+}
+
+::-webkit-scrollbar-track {
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #FFC90E;
+  border-radius: 3px;
+}
+
+/* For Internet Explorer and Edge Legacy */
+body {
+  -ms-overflow-style: -ms-autohiding-scrollbar;
+}
+
+/** multiselector */

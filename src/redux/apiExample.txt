@@ -1,0 +1,12 @@
+API Examples for apiUrl.js
+
+export const apiUrl= "https://www.drakaroltalaveraapi.rocazit.com/";
+export const drName= "Dr. Karol Talavera";
+
+export const apiUrl= "https://domain.example.com";
+export const drName= "Dr. Click Demo";
+
+export const apiUrl= "http://localhost:8000";
+export const drName= "Dr. Click Local";
+
+Before pushing to production make sure to build the project with the correct apiUrl 
